@@ -1,0 +1,7 @@
+nextflow.config
+nextflow.config_batch
+work/
+work/*
+test_data/*
+.nextflow/*
+.nextflow*

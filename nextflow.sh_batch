@@ -1,0 +1,12 @@
+#!/bin/bash
+
+samplesheet="samplesheet.csv"
+cov="cov_0.5"
+
+nextflow run \
+main.nf \
+-c nextflow.config_batch \
+-work-dir "s3://seqwell-dev/nextflow-work-dir/" \
+--samplesheet $samplesheet \
+--cov $cov \
+-resume -bg

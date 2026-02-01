@@ -1,0 +1,2 @@
+chr,vcf,vcf_index
+chr1,test_data/chr1_merged.vcf.sorted.vcf.gz,test_data/chr1_merged.vcf.sorted.vcf.gz.csi
